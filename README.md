@@ -16,6 +16,9 @@
 
 ## Featured Projects
 
+- [DeveloperPortfolio capstone](https://github.com/ayushkindo/DeveloperPortfolio) · [Live website](https://ayushkindo.github.io/DeveloperPortfolio/)
+  Linux workstation report, Bash backup script, and a Python summary of public API data.
+
 - [CSE103 Lab - LAB 3](https://github.com/ayushkindo/cse103-lab-LAB3)
   Git workflows, API interaction, shell scripting, and Markdown documentation
 
