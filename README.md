@@ -1,35 +1,40 @@
-# Hi, I am Ayush Kindo!
+<picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/ayush-mobile.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ayush.png">
+  <source media="(max-width: 600px)" srcset="./assets/ayush-mobile.gif">
+  <img src="./assets/ayush.gif" width="100%" alt="Ayush Kindo in mint pixel lettering, with Python, Linux and Git skill keys.">
+</picture>
 
-## About Me
+I study Artificial Intelligence and Data Science at K.R. Mangalam University. I’m learning full-stack development, starting with Python, Bash and the tools that help me test and share my work.
 
-- BCA (Artificial Intelligence & Data Science) Student at K.R. Mangalam University, Gurugram (Batch 2026-2029)
-- Currently learning: Linux shell scripting, Git/GitHub workflows, and Python
-- Interested in: Software / Full-Stack Development (Track A)
+## Evening local
 
-## Technical Skills
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/evening-local.png">
+  <img src="./assets/evening-local.gif" width="100%" alt="An amber train crosses a waterfront viaduct beneath a crescent moon.">
+</picture>
 
-| Category | Technologies |
-|----------|-----------------------------------------------------|
-| Languages | Python (Beginner), Bash / Shell Scripting |
-| Tools | Git, GitHub, VS Code, Linux Terminal, curl, Postman |
-| Concepts | File Systems, Process Management, REST APIs, Markdown |
+## From branch to main
 
-## Featured Projects
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/feature-branch.png">
+  <img src="./assets/feature-branch.gif" width="100%" alt="A marker leaves main, passes three feature commits, and rejoins the main Git branch.">
+</picture>
 
-- [DeveloperPortfolio capstone](https://github.com/ayushkindo/DeveloperPortfolio) · [Live website](https://ayushkindo.github.io/DeveloperPortfolio/)
-  Linux workstation report, Bash backup script, and a Python summary of public API data.
+## Lab work
 
-- [CSE103 Lab - LAB 3](https://github.com/ayushkindo/cse103-lab-LAB3)
-  Git workflows, API interaction, shell scripting, and Markdown documentation
+| Project | What you'll find |
+| --- | --- |
+| [DeveloperPortfolio](https://github.com/ayushkindo/DeveloperPortfolio) | A Linux workstation profile, a tested Bash backup and restore, and four lab reports. [Open the portfolio site](https://ayushkindo.github.io/DeveloperPortfolio/). |
+| [GitHub Collaboration & API Interaction](https://github.com/ayushkindo/cse103-lab-LAB3) | Git exercises and public REST API responses explored with curl and jq. |
+| [Learning roadmap](https://github.com/ayushkindo/developer-portfolio) | My six-semester learning plan and coding progress. |
 
-- [Developer Portfolio](https://github.com/ayushkindo/developer-portfolio)
-  Repository index, 6-semester learning roadmap, and coding progress tracker
+## Skills
 
-## Currently Working On
+| Area | Tools and practice |
+| --- | --- |
+| Languages | Python, Bash |
+| Developer tools | Linux, Git, GitHub, VS Code |
+| APIs and documentation | curl, jq, Postman, Markdown |
 
-- Semester 1 lab projects and building daily problem-solving habits
-
-## Connect With Me
-
-- LinkedIn : https://www.linkedin.com/in/ayushkindo
-- Email : ayushkindo8800@gmail.com
+[Connect on LinkedIn](https://www.linkedin.com/in/ayushkindo)
