@@ -1,40 +1,36 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/ayush-mobile.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ayush.png">
-  <source media="(max-width: 600px)" srcset="./assets/ayush-mobile.gif">
-  <img src="./assets/ayush.gif" width="100%" alt="Ayush Kindo in mint pixel lettering, with Python, Linux and Git skill keys.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/proof-mobile.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/proof.png">
+  <source media="(max-width: 600px)" srcset="./assets/proof-mobile.gif">
+  <img src="./assets/proof.gif" width="100%" alt="Ayush Kindo. Two paper strips encode the same seven bytes, AYUSH K. A scanner compares the original and restored patterns, one byte at a time.">
 </picture>
 
-I study Artificial Intelligence and Data Science at K.R. Mangalam University. I’m learning full-stack development, starting with Python, Bash and the tools that help me test and share my work.
+I’m Ayush, a BCA student studying AI and Data Science at K.R. Mangalam University. The animation above illustrates a question from my first-semester capstone: **when a backup script says it succeeded, how do I know I can get my file back?**
 
-## Evening local
+## One file, round trip
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/evening-local.png">
-  <img src="./assets/evening-local.gif" width="100%" alt="An amber train crosses a waterfront viaduct beneath a crescent moon.">
-</picture>
+I archived a folder, extracted it into a fresh directory, then ran this check:
 
-## From branch to main
+```bash
+cmp project/docs/notes.txt restored/project/docs/notes.txt && echo "Restore matches original"
+```
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/feature-branch.png">
-  <img src="./assets/feature-branch.gif" width="100%" alt="A marker leaves main, passes three feature commits, and rejoins the main Git branch.">
-</picture>
+The message printed. Both copies contained the same bytes. I also gave the script a missing folder and checked that it exited with an error. [Read the terminal runs in Lab 02](https://github.com/ayushkindo/DeveloperPortfolio/blob/main/Lab-02/Lab-02.pdf)
 
-## Lab work
+## On my workbench
 
-| Project | What you'll find |
+| Project | What to look for |
 | --- | --- |
-| [DeveloperPortfolio](https://github.com/ayushkindo/DeveloperPortfolio) | A Linux workstation profile, a tested Bash backup and restore, and four lab reports. [Open the portfolio site](https://ayushkindo.github.io/DeveloperPortfolio/). |
-| [GitHub Collaboration & API Interaction](https://github.com/ayushkindo/cse103-lab-LAB3) | Git exercises and public REST API responses explored with curl and jq. |
-| [Learning roadmap](https://github.com/ayushkindo/developer-portfolio) | My six-semester learning plan and coding progress. |
+| [DeveloperPortfolio](https://github.com/ayushkindo/DeveloperPortfolio) | Four lab reports, the Bash scripts that produced my system report and backup, and a [six-page guide](https://github.com/ayushkindo/DeveloperPortfolio/blob/main/Portfolio/Capstone_Report.pdf). |
+| [GitHub collaboration and APIs](https://github.com/ayushkindo/cse103-lab-LAB3) | Follow a JSON post from a raw curl response to a readable object and a list of keys with jq. |
+| [Learning roadmap](https://github.com/ayushkindo/DeveloperPortfolio/blob/main/Portfolio/learning_roadmap.md) | My next build is a Flask and SQLite task manager that can create, find and complete tasks. |
 
 ## Skills
 
-| Area | Tools and practice |
+| Area | Tools I use |
 | --- | --- |
-| Languages | Python, Bash |
-| Developer tools | Linux, Git, GitHub, VS Code |
-| APIs and documentation | curl, jq, Postman, Markdown |
+| Scripting | Bash, Python, Linux |
+| Collaboration | Git, GitHub, Markdown |
+| Inspecting APIs | curl, jq, Postman |
 
-[Connect on LinkedIn](https://www.linkedin.com/in/ayushkindo)
+[Portfolio website](https://ayushkindo.github.io/DeveloperPortfolio/) · [LinkedIn](https://www.linkedin.com/in/ayushkindo)
